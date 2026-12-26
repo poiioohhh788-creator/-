@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">سِكّة</string>
+    <string name="tagline">أسعارنا الرمزية — أقل من السوق 10% وبدون كسور</string>
+    <string name="mode_customer">وضع الزبون</string>
+    <string name="mode_captain">وضع الكابتن</string>
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_crane">كرين سريع</string>
+    <string name="tab_orders">طلباتي</string>
+    <string name="tab_account">حسابي</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "سِكّة",
+  "description": "تطبيق سِكّة للنقل وحجز المركبات في العراق: تكتك، ستوتة، كيا حمل، وكرين طوارئ 24 ساعة بأسعار صافية أقل من السوق 10%.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
